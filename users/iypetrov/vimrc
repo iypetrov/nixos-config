@@ -104,7 +104,7 @@ nnoremap <leader>x :let @+ = substitute(expand('%:p'), system('git rev-parse --s
 autocmd BufWritePre * :%s/\s\+$//e
 
 " Don't fold anything.
-autocmd BufWinEnter * set foldlevel=999999
+autocmd BufWinEnter * set nofoldenable
 
 " vimwiki triggers spell checks without spell being configured.
 autocmd FileType vimwiki setlocal nospell
